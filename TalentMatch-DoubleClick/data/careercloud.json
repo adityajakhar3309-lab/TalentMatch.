@@ -1,0 +1,103 @@
+[
+  {
+    "jobId": "j3",
+    "title": "Backend Engineer",
+    "company": "Stackwell",
+    "location": "Pune",
+    "remote": false,
+    "jobType": "Full-time",
+    "requiredSkills": [
+      "Python",
+      "SQL",
+      "Docker"
+    ],
+    "niceSkills": [
+      "AWS",
+      "Git"
+    ],
+    "minYears": 3,
+    "salary": "\u20b916\u201324 LPA",
+    "color": "#b45309",
+    "description": "Design reliable services and well-documented APIs. Collaborate on data models, testing, observability, and deployment workflows in a supportive engineering team.",
+    "postedAt": "2026-11-23T09:00:00Z",
+    "sources": [
+      "CareerCloud"
+    ]
+  },
+  {
+    "jobId": "j6",
+    "title": "Data Analyst",
+    "company": "Northstar",
+    "location": "Hyderabad",
+    "remote": true,
+    "jobType": "Full-time",
+    "requiredSkills": [
+      "Python",
+      "SQL",
+      "Statistics"
+    ],
+    "niceSkills": [
+      "Tableau",
+      "Git"
+    ],
+    "minYears": 1,
+    "salary": "\u20b99\u201315 LPA",
+    "color": "#0369a1",
+    "description": "Explore sample datasets, make useful dashboards, and communicate clear findings. Partner with product teams to ask better questions and improve data quality.",
+    "postedAt": "2026-11-20T09:00:00Z",
+    "sources": [
+      "CareerCloud"
+    ]
+  },
+  {
+    "jobId": "j9",
+    "title": "Product Engineer",
+    "company": "Daybreak",
+    "location": "Delhi",
+    "remote": true,
+    "jobType": "Full-time",
+    "requiredSkills": [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "Git"
+    ],
+    "niceSkills": [
+      "SQL",
+      "Node.js"
+    ],
+    "minYears": 2,
+    "salary": "\u20b914\u201320 LPA",
+    "color": "#c2410c",
+    "description": "Own features from first sketch to release. Join a fictional early-stage team creating useful tools, with attention to product thinking, usability, and performance.",
+    "postedAt": "2026-11-17T09:00:00Z",
+    "sources": [
+      "CareerCloud"
+    ]
+  },
+  {
+    "jobId": "j2",
+    "title": "React Developer",
+    "company": "Orbit Labs",
+    "location": "Remote",
+    "remote": true,
+    "jobType": "Full-time",
+    "requiredSkills": [
+      "React",
+      "JavaScript",
+      "CSS"
+    ],
+    "niceSkills": [
+      "TypeScript",
+      "Testing"
+    ],
+    "minYears": 1,
+    "salary": "\u20b910\u201316 LPA",
+    "color": "#0f766e",
+    "description": "Help small teams do their best work. Build fast, accessible web experiences and reusable components for our fictional team collaboration toolkit.",
+    "postedAt": "2026-11-24T09:00:00Z",
+    "sources": [
+      "CareerCloud"
+    ]
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "jobId": "j1",
+    "title": "Frontend Engineer",
+    "company": "Forma",
+    "location": "Bengaluru",
+    "remote": true,
+    "jobType": "Full-time",
+    "requiredSkills": [
+      "React",
+      "TypeScript",
+      "CSS",
+      "Git"
+    ],
+    "niceSkills": [
+      "Testing",
+      "Figma"
+    ],
+    "minYears": 2,
+    "salary": "\u20b912\u201318 LPA",
+    "color": "#4338CA",
+    "description": "Build thoughtful interfaces for a collaborative design platform. Work closely with product designers, own accessible React components, and make complex workflows feel simple.",
+    "postedAt": "2026-11-25T09:00:00Z",
+    "sources": [
+      "Launchpad"
+    ]
+  },
+  {
+    "jobId": "j4",
+    "title": "Full Stack Developer",
+    "company": "Mintbase",
+    "location": "Bengaluru",
+    "remote": true,
+    "jobType": "Full-time",
+    "requiredSkills": [
+      "React",
+      "Node.js",
+      "TypeScript",
+      "SQL"
+    ],
+    "niceSkills": [
+      "Docker",
+      "AWS"
+    ],
+    "minYears": 2,
+    "salary": "\u20b914\u201322 LPA",
+    "color": "#047857",
+    "description": "Bring new product ideas to life across the stack. Develop React experiences, improve Node.js services, and collaborate with peers on maintainable systems.",
+    "postedAt": "2026-11-22T09:00:00Z",
+    "sources": [
+      "Launchpad"
+    ]
+  },
+  {
+    "jobId": "j7",
+    "title": "Frontend Intern",
+    "company": "Bloom Studio",
+    "location": "Bengaluru",
+    "remote": false,
+    "jobType": "Internship",
+    "requiredSkills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "niceSkills": [
+      "React",
+      "Git"
+    ],
+    "minYears": 0,
+    "salary": "\u20b925\u201340k / month",
+    "color": "#7c3aed",
+    "description": "Learn by building with a small product team. Contribute responsive pages, write component tests, and receive regular feedback from experienced engineers.",
+    "postedAt": "2026-11-19T09:00:00Z",
+    "sources": [
+      "Launchpad"
+    ]
+  },
+  {
+    "jobId": "j3",
+    "title": "Backend Engineer",
+    "company": "Stackwell",
+    "location": "Pune",
+    "remote": false,
+    "jobType": "Full-time",
+    "requiredSkills": [
+      "Python",
+      "SQL",
+      "Docker"
+    ],
+    "niceSkills": [
+      "AWS",
+      "Git"
+    ],
+    "minYears": 3,
+    "salary": "\u20b916\u201324 LPA",
+    "color": "#b45309",
+    "description": "Design reliable services and well-documented APIs. Collaborate on data models, testing, observability, and deployment workflows in a supportive engineering team.",
+    "postedAt": "2026-11-23T09:00:00Z",
+    "sources": [
+      "Launchpad"
+    ]
+  }
+]

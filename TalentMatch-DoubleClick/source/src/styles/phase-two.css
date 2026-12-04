@@ -1,0 +1,196 @@
+.type-field {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  perspective: 1000px;
+  isolation: isolate;
+  mask-image: linear-gradient(#000, #0008 45%, #000 90%);
+}
+.type-plane {
+  position: absolute;
+  left: -25%;
+  width: 150%;
+  transform-style: preserve-3d;
+}
+.type-track {
+  display: flex;
+  width: max-content;
+  white-space: nowrap;
+  font:
+    800 clamp(80px, 12vw, 230px)/1 "Plus Jakarta Sans Variable",
+    sans-serif;
+  letter-spacing: -0.075em;
+}
+.type-track > span {
+  flex: none;
+}
+.plane-0 {
+  top: 1%;
+  transform: translateZ(-140px) rotateY(6deg) rotateZ(-3deg);
+  color: transparent;
+  -webkit-text-stroke: 1px #a9cfff38;
+}
+.plane-1 {
+  top: 43%;
+  transform: translateZ(-65px) rotateY(-5deg) rotateZ(2deg);
+  color: #b9d6ff0a;
+}
+.plane-2 {
+  bottom: 4%;
+  transform: translateZ(32px) rotateY(3deg) rotateZ(-2deg);
+  color: transparent;
+  -webkit-text-stroke: 1px #a4d8ff27;
+}
+.role-controls {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  margin-top: 16px;
+}
+.role-controls label {
+  color: #a9bad2;
+  font-size: 11px;
+  flex: 1;
+}
+.role-controls select {
+  margin-top: 5px;
+  background-color: #102139;
+  color: #deebfb;
+  border-color: #324860;
+  font-size: 13px;
+}
+.role-controls > button {
+  color: #c3d9ee;
+  background: #122338;
+  border: 1px solid #324860;
+  border-radius: 10px;
+  height: 44px;
+  width: 44px;
+}
+.role-stage .ref-live-title {
+  min-height: 84px;
+}
+.role-mask {
+  overflow: hidden;
+}
+.role-stage .ref-skills {
+  min-height: 88px;
+  align-content: flex-start;
+}
+.role-stage .ref-live-score {
+  font-variant-numeric: tabular-nums;
+}
+.role-stage .ref-live-title p {
+  font-variant-numeric: tabular-nums;
+}
+.role-stage .ref-skills button[data-leaving="true"] {
+  transform: scale(0.7);
+  opacity: 0;
+}
+.role-stage .ref-skills button {
+  transition:
+    opacity 0.18s,
+    transform 0.18s,
+    background 0.2s;
+}
+.role-stage.role-exit .role-mask h3 {
+  translate: 0 -110%;
+  opacity: 0;
+}
+.role-mask h3 {
+  transition:
+    translate 0.18s,
+    opacity 0.18s;
+}
+.role-stage .ref-live-top i {
+  transition: box-shadow 0.2s;
+}
+.role-stage.role-exit .ref-live-top i {
+  box-shadow: 0 0 12px 4px #91dcf9aa;
+}
+[data-motion="on"] .role-mask h3 {
+  animation: role-arrive 0.42s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes role-arrive {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+[data-motion="on"] .reference-home .ref-updates {
+  z-index: 2;
+  transform-origin: 50% 100%;
+  transform: translateY(calc(-34px * var(--closing, 0)))
+    scale(calc(1 - 0.035 * var(--closing, 0)));
+  border-radius: 0 0 calc(44px * var(--closing, 0))
+    calc(44px * var(--closing, 0));
+  box-shadow: 0 18px 35px #0004;
+}
+[data-motion="on"] .reference-home .ref-footer {
+  overflow: clip;
+  isolation: isolate;
+  clip-path: inset(
+    0 round calc(42px - 24px * var(--closing, 0))
+      calc(42px - 24px * var(--closing, 0)) 0 0
+  );
+}
+[data-motion="on"] .ref-footer:before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 25%;
+  background: linear-gradient(#c7dcee35, transparent);
+  border-radius: inherit;
+  transform: translateY(calc(-60% * var(--closing, 0)));
+  pointer-events: none;
+  z-index: -1;
+}
+[data-motion="on"] .ref-footer-grid > div {
+  --delay: 0;
+  transform: translateY(
+    calc(32px * (1 - clamp(0, (var(--closing, 0) - var(--delay)) * 2, 1)))
+  );
+}
+.ref-footer-grid > div:nth-child(2) {
+  --delay: 0.05 !important;
+}
+.ref-footer-grid > div:nth-child(3) {
+  --delay: 0.12 !important;
+}
+.ref-footer-grid > div:nth-child(4) {
+  --delay: 0.18 !important;
+}
+[data-motion="on"] .ref-footer-word {
+  transform: perspective(1000px)
+    translateY(calc(48px * (1 - var(--closing, 0))))
+    rotateX(calc(12deg * (1 - var(--closing, 0))));
+  transform-origin: 50% 100%;
+}
+@media (max-width: 600px) {
+  .role-stage .ref-live-title h3 {
+    font-size: 19px;
+  }
+  .role-stage .ref-live-title {
+    min-height: 92px;
+  }
+  .role-stage .ref-skills {
+    min-height: 142px;
+  }
+  .type-plane {
+    opacity: 0.75;
+  }
+}
+[data-motion="on"] .reference-home .ref-footer {
+  margin-top: calc(-1 * clamp(24px, 5vh, 56px));
+  padding-top: calc(clamp(24px, 5vh, 56px) + 70px);
+}
+@media (max-width: 767px) {
+  [data-motion="on"] .reference-home .ref-footer {
+    padding-top: calc(clamp(24px, 5vh, 56px) + 45px);
+  }
+}

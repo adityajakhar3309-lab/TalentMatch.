@@ -1,0 +1,103 @@
+[
+  {
+    "jobId": "j2",
+    "title": "React Developer",
+    "company": "Orbit Labs",
+    "location": "Remote",
+    "remote": true,
+    "jobType": "Full-time",
+    "requiredSkills": [
+      "React",
+      "JavaScript",
+      "CSS"
+    ],
+    "niceSkills": [
+      "TypeScript",
+      "Testing"
+    ],
+    "minYears": 1,
+    "salary": "\u20b910\u201316 LPA",
+    "color": "#0f766e",
+    "description": "Help small teams do their best work. Build fast, accessible web experiences and reusable components for our fictional team collaboration toolkit.",
+    "postedAt": "2026-11-24T09:00:00Z",
+    "sources": [
+      "DevBoard"
+    ]
+  },
+  {
+    "jobId": "j5",
+    "title": "UI Engineer",
+    "company": "Outline",
+    "location": "Mumbai",
+    "remote": false,
+    "jobType": "Contract",
+    "requiredSkills": [
+      "JavaScript",
+      "CSS",
+      "Figma"
+    ],
+    "niceSkills": [
+      "React",
+      "Git"
+    ],
+    "minYears": 2,
+    "salary": "\u20b98\u201314 LPA",
+    "color": "#be185d",
+    "description": "Turn expressive design systems into polished user interfaces. Make responsive layouts, accessible controls, and elegant interactions for a fictional creative studio.",
+    "postedAt": "2026-11-21T09:00:00Z",
+    "sources": [
+      "DevBoard"
+    ]
+  },
+  {
+    "jobId": "j8",
+    "title": "Platform Engineer",
+    "company": "Cloudnest",
+    "location": "Remote",
+    "remote": true,
+    "jobType": "Full-time",
+    "requiredSkills": [
+      "Docker",
+      "AWS",
+      "Python"
+    ],
+    "niceSkills": [
+      "Kubernetes",
+      "SQL"
+    ],
+    "minYears": 4,
+    "salary": "\u20b920\u201330 LPA",
+    "color": "#475569",
+    "description": "Improve the developer experience with reliable infrastructure and automation. Practice monitoring, review deployment patterns, and document operational runbooks.",
+    "postedAt": "2026-11-18T09:00:00Z",
+    "sources": [
+      "DevBoard"
+    ]
+  },
+  {
+    "jobId": "j1",
+    "title": "Frontend Engineer",
+    "company": "Forma",
+    "location": "Bengaluru",
+    "remote": true,
+    "jobType": "Full-time",
+    "requiredSkills": [
+      "React",
+      "TypeScript",
+      "CSS",
+      "Git"
+    ],
+    "niceSkills": [
+      "Testing",
+      "Figma"
+    ],
+    "minYears": 2,
+    "salary": "\u20b912\u201318 LPA",
+    "color": "#4338CA",
+    "description": "Build thoughtful interfaces for a collaborative design platform. Work closely with product designers, own accessible React components, and make complex workflows feel simple.",
+    "postedAt": "2026-11-25T09:00:00Z",
+    "sources": [
+      "DevBoard"
+    ]
+  }
+]
